@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+venv/
+env/
+stego_*.png
+stego_*.jpg
+*.encrypted
